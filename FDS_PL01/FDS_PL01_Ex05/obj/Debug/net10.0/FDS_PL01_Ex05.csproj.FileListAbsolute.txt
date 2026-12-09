@@ -1,0 +1,14 @@
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\bin\Debug\net10.0\FDS_PL01_Ex05.exe
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\bin\Debug\net10.0\FDS_PL01_Ex05.deps.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\bin\Debug\net10.0\FDS_PL01_Ex05.runtimeconfig.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\bin\Debug\net10.0\FDS_PL01_Ex05.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\bin\Debug\net10.0\FDS_PL01_Ex05.pdb
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\FDS_PL01_Ex05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\FDS_PL01_Ex05.AssemblyInfoInputs.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\FDS_PL01_Ex05.AssemblyInfo.cs
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\FDS_PL01_Ex05.csproj.CoreCompileInputs.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\FDS_PL01_Ex05.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\refint\FDS_PL01_Ex05.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\FDS_PL01_Ex05.pdb
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\FDS_PL01_Ex05.genruntimeconfig.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_PL01_Ex05\obj\Debug\net10.0\ref\FDS_PL01_Ex05.dll

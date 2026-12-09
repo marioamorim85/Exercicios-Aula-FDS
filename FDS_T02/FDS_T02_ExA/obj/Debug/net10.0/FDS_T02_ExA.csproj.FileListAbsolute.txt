@@ -1,0 +1,16 @@
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_ExA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_ExA.AssemblyInfoInputs.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_ExA.AssemblyInfo.cs
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_ExA.csproj.CoreCompileInputs.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\bin\Debug\net10.0\FDS_T02_ExA.exe
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\bin\Debug\net10.0\FDS_T02_ExA.deps.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\bin\Debug\net10.0\FDS_T02_ExA.runtimeconfig.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\bin\Debug\net10.0\FDS_T02_ExA.runtimeconfig.dev.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\bin\Debug\net10.0\FDS_T02_ExA.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\bin\Debug\net10.0\FDS_T02_ExA.pdb
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_ExA.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\refint\FDS_T02_ExA.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_ExA.pdb
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_ExA.genruntimeconfig.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\ref\FDS_T02_ExA.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula\FDS_T02\FDS_T02_ExA\obj\Debug\net10.0\FDS_T02_.34A0E813.Up2Date
