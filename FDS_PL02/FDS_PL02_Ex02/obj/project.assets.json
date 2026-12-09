@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_PL02\\FDS_PL02_Ex02\\FDS_PL02_Ex02.csproj",
+      "projectUniqueName": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_PL02\\FDS_PL02_Ex02\\FDS_PL02_Ex02.csproj",
       "projectName": "FDS_PL02_Ex02",
-      "projectPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_PL02\\FDS_PL02_Ex02\\FDS_PL02_Ex02.csproj",
+      "projectPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_PL02\\FDS_PL02_Ex02\\FDS_PL02_Ex02.csproj",
       "packagesPath": "C:\\Users\\mario\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_PL02\\FDS_PL02_Ex02\\obj\\",
+      "outputPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_PL02\\FDS_PL02_Ex02\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\mario\\AppData\\Roaming\\NuGet\\NuGet.Config"
