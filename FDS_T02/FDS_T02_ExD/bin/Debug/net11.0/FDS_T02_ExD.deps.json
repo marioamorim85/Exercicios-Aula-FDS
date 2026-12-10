@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "FDS_T02_ExD/1.0.0": {
+        "runtime": {
+          "FDS_T02_ExD.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FDS_T02_ExD/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

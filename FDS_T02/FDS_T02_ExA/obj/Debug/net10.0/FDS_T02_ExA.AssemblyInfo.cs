@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FDS_T02_ExA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58956ca1744e945526618b21815113312178651d")]
 [assembly: System.Reflection.AssemblyProductAttribute("FDS_T02_ExA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FDS_T02_ExA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj": {}
+    "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj": {
+    "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj",
+        "projectUniqueName": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj",
         "projectName": "FDS_T02_ExB",
-        "projectPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj",
+        "projectPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_T02\\FDS_T02_ExB\\FDS_T02_ExB.csproj",
         "packagesPath": "C:\\Users\\mario\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula\\FDS_T02\\FDS_T02_ExB\\obj\\",
+        "outputPath": "C:\\Users\\mario\\OneDrive\\Documentos\\ISTEC\\2026-2027\\1º Semestre\\DS - 1ºano\\Fundamentos de Desenvolvimento de Software - 50h\\Exercícios Aula FDS\\FDS_T02\\FDS_T02_ExB\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mario\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",

@@ -71,13 +71,3 @@ do
 while (opcao != 0);     // o menu repete enquanto não for escolhida a opção 0
 
 Console.WriteLine($"Conversões feitas: {conversoes}");
-
-// Notas para a aula:
-// - break dentro do switch sai do switch, NÃO sai do do-while.
-// - A variável opcao é declarada fora do do-while porque a condição do while precisa dela.
-// - Variáveis declaradas dentro de um case (celsius, km...) só existem nesse switch.
-
-// Testes feitos em aula
-// 1 / 100 / 0           → 100,0 °C = 212,0 °F; conversões: 1
-// 2 / -5 / abc / 42,195 / 0 → dois erros; 42,20 km = 26,22 milhas; conversões: 1
-// 7 / x / 0             → duas vezes "Opção inexistente"; conversões: 0
