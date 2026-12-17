@@ -1,0 +1,17 @@
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\bin\Debug\net11.0\FDS_T03_ExB.exe
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\bin\Debug\net11.0\FDS_T03_ExB.deps.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\bin\Debug\net11.0\FDS_T03_ExB.runtimeconfig.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\bin\Debug\net11.0\FDS_T03_ExB.runtimeconfig.dev.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\bin\Debug\net11.0\FDS_T03_ExB.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\bin\Debug\net11.0\FDS_T03_ExB.pdb
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.AssemblyInfoInputs.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.AssemblyInfo.cs
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.csproj.CoreCompileInputs.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.sourcelink.json
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\refint\FDS_T03_ExB.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.pdb
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_ExB.genruntimeconfig.cache
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\ref\FDS_T03_ExB.dll
+C:\Users\mario\OneDrive\Documentos\ISTEC\2026-2027\1º Semestre\DS - 1ºano\Fundamentos de Desenvolvimento de Software - 50h\Exercícios Aula FDS\FDS_T03\FDS_T03_ExB\obj\Debug\net11.0\FDS_T03_.639F6F69.Up2Date
